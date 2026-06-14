@@ -1,9 +1,24 @@
 # PandemicPulse: Global Epidemiological Analytics with Big Data
-![PandemicPulse Architecture](PandemicPulse_Architecture.png)
+
+![PandemicPulse Architecture](docs/PandemicPulse_Architecture.png)
 
 PandemicPulse is a Big Data platform designed to collect, process, analyze and visualize global epidemiological data through a unified architecture combining distributed processing, real-time streaming, graph analytics and interactive dashboards.
 
 The project integrates heterogeneous data sources related to COVID-19 and infodemic phenomena, transforming them into actionable insights for public health analysis and decision support.
+
+---
+
+## Key Highlights
+
+- 450,000+ epidemiological records processed
+- 184 countries analyzed
+- Apache Spark distributed ETL pipeline
+- Real-time streaming with Apache Kafka
+- MongoDB and Neo4j integration
+- Random Forest forecasting (+60 days)
+- Infodemic analysis using Google Trends and FakeCovid
+- Interactive Streamlit dashboard
+- Fully containerized deployment with Docker Compose
 
 ---
 
@@ -22,7 +37,7 @@ The final result is an interactive dashboard capable of exploring historical dat
 
 ## Architecture
 
-The system is built around a multi-layer Big Data architecture:
+The system is built around a multi-layer Big Data architecture.
 
 ### Data Sources
 
@@ -123,7 +138,7 @@ Graph queries identify:
 
 ## Dashboard
 
-The Streamlit dashboard provides four main analytical areas:
+The Streamlit dashboard provides four main analytical areas.
 
 ### Global Overview
 
@@ -187,16 +202,26 @@ The Streamlit dashboard provides four main analytical areas:
 
 ```text
 .
-├── docker-compose.yml
-├── Dockerfile
-├── requirements.txt
-├── start.sh
-├── 2_spark_to_mongo.py
-├── 5_dashboard.py
-├── 6_kafka_producer_adapted.py
-├── 7_kafka_consumer_adapted.py
-├── 8_neo4j_graph_analysis.py
-└── README.md
+├── README.md
+│
+├── docs/
+│   ├── PandemicPulse_Presentation.pdf
+│   └── PandemicPulse_Architecture.png
+│
+├── infrastructure/
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│   ├── requirements.txt
+│   └── start.sh
+│
+├── scripts/
+│   ├── 2_spark_to_mongo.py
+│   ├── 5_dashboard.py
+│   ├── 6_kafka_producer_adapted.py
+│   ├── 7_kafka_consumer_adapted.py
+│   └── 8_neo4j_graph_analysis.py
+│
+└── screenshots/
 ```
 
 ---
@@ -213,12 +238,18 @@ The Streamlit dashboard provides four main analytical areas:
 
 ---
 
+## Academic Context
+
+This project was developed as part of the Information Systems for Big Data course within the M.Sc. in Data Science and Innovation Management at the University of Salerno.
+
+The objective was to design and implement an end-to-end Big Data analytics platform integrating distributed processing, streaming architectures, graph databases and predictive analytics.
+
+---
+
 ## Authors
 
-Giuseppe Rega  
-Asia Bruno  
-Felicita Giliberti
+**Giuseppe Rega**  
+**Asia Bruno**  
+**Felicita Giliberti**
 
 University of Salerno
-
-Course: Information Systems for Big Data
